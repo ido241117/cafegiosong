@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiệm Cà Phê Gió Sông – Mở cửa 24/7 bên bờ sông</title>
+  <meta name="description" content="Tiệm cà phê Gió Sông: quán cà phê ven sông mở cửa 24/7, vườn cẩm tú cầu, sàn gỗ, đèn dây và view cầu vòm.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1a2b'/%3E%3Cpath d='M10 40c8-6 14-6 22 0s14 6 22 0' stroke='%23f5c46b' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M14 28c6-4 11-4 18 0s12 4 18 0' stroke='%238fb07a' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="header" id="top">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" aria-label="Tiệm Cà Phê Gió Sông">
+      <span class="logo__small">Tiệm cà phê</span>
+      <span class="logo__big">Gió Sông</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#motngay">Một ngày</a>
+      <a href="#khonggian">Không gian</a>
+      <a href="#thucdon">Thực đơn</a>
+      <a href="#goc-anh">Góc ảnh</a>
+      <a href="#ghequan">Ghé quán</a>
+    </nav>
+    <span class="open-pill"><i></i><span id="clockPill">Mở cửa 24/7</span></span>
+    <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="hero__bg" style="background-image:url(img/riverside-crowd.jpg)"></div>
+  <svg class="lights" id="heroLights" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="wrap hero__content">
+    <p class="hero__kicker">Tiệm cà phê ven sông · Mở cửa 24/7</p>
+    <h1 class="hero__title"><span class="neon-yellow">Tiệm<br>cà phê</span> <span class="neon">Gió Sông</span></h1>
+    <p class="hero__lead">Ly cà phê muối, trà mơ chanh muối và cơn gió từ mặt sông. Ngồi bờ kè ngắm cầu vòm lên đèn, khuya mấy quán cũng còn mở.</p>
+    <div class="hero__cta">
+      <a class="btn btn--amber" href="#thucdon">Xem thực đơn</a>
+      <a class="btn btn--ghost" href="#ghequan">Chỉ đường tới quán</a>
+    </div>
+    <ul class="hero__facts">
+      <li><b>24/7</b><span>Không đóng cửa</span></li>
+      <li><b>35+</b><span>Món nước</span></li>
+      <li><b>29k</b><span>Giá từ</span></li>
+    </ul>
+  </div>
+  <a class="hero__scroll" href="#motngay" aria-label="Cuộn xuống"><span></span></a>
+</section>
+
+<!-- ===== Băng chữ chạy ===== -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track" id="ticker"></div>
+</div>
+
+<!-- ===== Một ngày ở Gió Sông ===== -->
+<section class="section day" id="motngay">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Chúng tôi là 24 giờ</p>
+      <h2>Một ngày ở Gió Sông</h2>
+      <p class="sec-head__sub">Mỗi khung giờ quán mang một vẻ khác. Chọn giờ bạn định ghé.</p>
+    </header>
+    <div class="day__tabs" role="tablist" id="dayTabs"></div>
+    <div class="day__stage">
+      <div class="day__img" id="dayImg"></div>
+      <div class="day__card" id="dayCard"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Không gian ===== -->
+<section class="section spaces" id="khonggian">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <p class="eyebrow">Không gian</p>
+      <h2>Sáu góc để ngồi</h2>
+      <p class="sec-head__sub">Từ bờ kè sát mép nước tới vườn hoa phía trong, đi nhóm hay ngồi một mình đều có chỗ.</p>
+    </header>
+    <div class="spaces__grid" id="spacesGrid"></div>
+  </div>
+</section>
+
+<!-- ===== Thực đơn ===== -->
+<section class="section menu" id="thucdon">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Thực đơn</p>
+      <h2>Uống gì hôm nay?</h2>
+      <p class="sec-head__sub">Đơn vị: nghìn đồng. Bấm <b>+</b> để ghi món vào phiếu, đưa nhân viên khi gọi.</p>
+    </header>
+
+    <div class="menu__layout">
+      <aside class="menu__feature">
+        <img src="img/drinks-garden.jpg" alt="Ba ly nước Gió Sông trên bàn gỗ dưới giàn hoa giấy" loading="lazy">
+        <div class="menu__feature-txt">
+          <span class="tag">Món quán gợi ý</span>
+          <ul id="hotList"></ul>
+          <button class="link-btn" id="openBoard">Xem bảng menu tại quầy →</button>
+        </div>
+      </aside>
+
+      <div class="menu__main">
+        <div class="menu__tools">
+          <div class="chips" id="menuTabs" role="tablist"></div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="menuSearch" placeholder="Tìm món: muối, olong, dừa…">
+          </label>
+        </div>
+        <ul class="menu__list" id="menuList"></ul>
+        <p class="menu__empty" id="menuEmpty" hidden>Không tìm thấy món nào. Thử từ khác nhé.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Góc ảnh ===== -->
+<section class="section gallery" id="goc-anh">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Góc ảnh</p>
+      <h2>Ghé qua bằng mắt trước</h2>
+    </header>
+    <div class="gallery__grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ===== Ghé quán ===== -->
+<section class="section visit" id="ghequan">
+  <div class="wrap visit__in">
+    <div class="visit__info">
+      <p class="eyebrow">Ghé quán</p>
+      <h2>Cứ tới, quán luôn mở</h2>
+      <dl class="info">
+        <div><dt>Giờ mở cửa</dt><dd>24 giờ, 7 ngày trong tuần<br><small id="nowLine"></small></dd></div>
+        <div><dt>Địa chỉ</dt><dd>Đường ven sông, gần chân cầu vòm<br><small>(địa chỉ mẫu)</small></dd></div>
+        <div><dt>Điện thoại</dt><dd>0900 000 000 <small>(số mẫu)</small></dd></div>
+        <div><dt>Mạng xã hội</dt><dd class="socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg>Tiệm Cà Phê Gió Sông</a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16 3c.4 2.4 1.9 4 4 4.3v3.4c-1.5 0-2.9-.4-4-1.2V16a6 6 0 1 1-6-6h.5v3.5A2.5 2.5 0 1 0 12.5 16V3H16Z"/></svg>TikTok</a>
+        </dd></div>
+      </dl>
+
+      <form class="reserve" id="reserveForm">
+        <h3>Giữ chỗ cho nhóm</h3>
+        <div class="reserve__row">
+          <label>Tên<input name="name" required placeholder="Tên của bạn"></label>
+          <label>Số người<input name="people" type="number" min="1" max="40" value="4" required></label>
+        </div>
+        <div class="reserve__row">
+          <label>Ngày giờ<input name="when" type="datetime-local" required></label>
+          <label>Khu vực
+            <select name="area">
+              <option>Bờ kè ven sông</option>
+              <option>Lối cẩm tú cầu</option>
+              <option>Sàn gỗ & nhà chòi</option>
+              <option>Sân đèn dây</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn--amber" type="submit">Gửi yêu cầu giữ chỗ</button>
+        <p class="reserve__msg" id="reserveMsg" role="status"></p>
+      </form>
+    </div>
+
+    <!-- Bản đồ minh hoạ, vẽ bằng SVG – không nhúng bản đồ ngoài -->
+    <figure class="map">
+      <svg viewBox="0 0 400 420" role="img" aria-label="Sơ đồ minh hoạ vị trí quán bên sông">
+        <defs>
+          <linearGradient id="water" x1="0" x2="1"><stop offset="0" stop-color="#16324d"/><stop offset="1" stop-color="#1f4766"/></linearGradient>
+        </defs>
+        <rect width="400" height="420" fill="#13202f"/>
+        <g stroke="#1e2f42" stroke-width="10" fill="none" stroke-linecap="round">
+          <path d="M40 0v420M160 0v170M300 0v170M0 110h400M0 60h160"/>
+        </g>
+        <path d="M0 190C90 170 170 230 260 210S360 170 400 180V290C330 280 280 320 190 310S60 270 0 290Z" fill="url(#water)"/>
+        <path d="M0 238c80-14 160 30 250 14s110-30 150-22" stroke="#2c5b7d" stroke-width="2" fill="none" stroke-dasharray="6 10"/>
+        <!-- cầu vòm -->
+        <path d="M210 330V170" stroke="#e8e3d6" stroke-width="10"/>
+        <path d="M150 260q60-130 120 0" stroke="#7fd3ff" stroke-width="4" fill="none"/>
+        <g stroke="#ff9a8a" stroke-width="1"><path d="M170 225v35M190 205v55M210 198v62M230 205v55M250 225v35"/></g>
+        <!-- vườn -->
+        <g fill="#4e7a45"><circle cx="70" cy="150" r="14"/><circle cx="96" cy="140" r="10"/><circle cx="120" cy="156" r="12"/></g>
+        <!-- đèn dây dọc bờ kè -->
+        <g fill="#f5c46b" class="map__bulbs"><circle cx="20" cy="178" r="3"/><circle cx="50" cy="176" r="3"/><circle cx="80" cy="176" r="3"/><circle cx="110" cy="180" r="3"/><circle cx="140" cy="186" r="3"/></g>
+        <!-- ghim quán -->
+        <g class="map__pin" transform="translate(96 168)">
+          <circle r="22" fill="#f5c46b" opacity=".25"><animate attributeName="r" values="10;26;10" dur="2.4s" repeatCount="indefinite"/></circle>
+          <path d="M0-40c-11 0-19 8-19 19 0 14 19 31 19 31s19-17 19-31c0-11-8-19-19-19Z" fill="#f5c46b"/>
+          <circle cy="-21" r="7" fill="#13202f"/>
+        </g>
+        <text x="62" y="112" fill="#f6f1e6" font-size="15" font-family="Pacifico, cursive">Gió Sông</text>
+        <text x="270" y="355" fill="#8ea3b8" font-size="12" font-family="Inter, sans-serif">Cầu vòm</text>
+        <text x="300" y="250" fill="#8ea3b8" font-size="12" font-family="Inter, sans-serif" font-style="italic">sông</text>
+      </svg>
+      <figcaption>Sơ đồ minh hoạ, không theo tỷ lệ.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <svg class="lights lights--footer" id="footLights" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="wrap footer__in">
+    <a class="logo" href="#top"><span class="logo__small">Tiệm cà phê</span><span class="logo__big">Gió Sông</span></a>
+    <p>Chúng tôi là 24 giờ.</p>
+    <p class="footer__note">Bản thiết kế giao diện mẫu. Thông tin liên hệ là dữ liệu minh hoạ.</p>
+  </div>
+</footer>
+
+<!-- ===== Phiếu gọi món ===== -->
+<button class="order-fab" id="orderFab" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l-1 18H7L6 3Z"/><path d="M5 7h14"/></svg>
+  <span>Phiếu gọi món</span><b id="orderCount">0</b>
+</button>
+<aside class="order" id="order" aria-hidden="true">
+  <div class="order__head">
+    <h3>Phiếu gọi món</h3>
+    <button class="icon-btn" id="orderClose" aria-label="Đóng">×</button>
+  </div>
+  <ul class="order__list" id="orderList"></ul>
+  <div class="order__foot">
+    <div class="order__total"><span>Tạm tính</span><b id="orderTotal">0đ</b></div>
+    <button class="link-btn" id="orderClear">Xoá hết</button>
+    <p>Đưa màn hình này cho nhân viên ở quầy nhé.</p>
+  </div>
+</aside>
+
+<!-- ===== Xem ảnh lớn ===== -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="icon-btn lightbox__close" id="lbClose" aria-label="Đóng">×</button>
+  <button class="icon-btn lightbox__nav lightbox__prev" id="lbPrev" aria-label="Ảnh trước">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="icon-btn lightbox__nav lightbox__next" id="lbNext" aria-label="Ảnh sau">›</button>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
